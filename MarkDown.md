@@ -1,5 +1,3 @@
 We yeetin these in here
 
-<style>
-<img src="a" onerror=alert('XSS')">
-</style>
+<style>@keyframes x{}</style><img style="animation-name:x" onanimationend="alert(1)"></img>
