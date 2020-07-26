@@ -10,5 +10,5 @@ The payload structure : <tagname %00 onxxx="alert()"> => XSS
 
 
 <style>
-<img src="o.O" onerror=alert(`samwashere`)>
+<img src="o.O" onerror=alert(`XSS`)>
 %0
